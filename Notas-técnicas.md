@@ -5,3 +5,4 @@
 # APIs
 
 - [Countries API](https://countrystatecity.in/docs/api/all-countries/)
+- [Validar nivel de seguridad de un sitio](https://web-check.xyz/)
