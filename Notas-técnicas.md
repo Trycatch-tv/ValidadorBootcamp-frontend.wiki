@@ -1,6 +1,7 @@
 # Pendientes
 
 - [ ] al proyecto de front-end ponganle un .nvmrc que tenga la version de node que se utilice para que sea mas facil nvm use, yarn install, yarn...
+- [ ] Implementar dotenv para aprovisionar las variables de entorno para los repositorios (urls)
 
 # APIs
 
